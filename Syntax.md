@@ -38,7 +38,6 @@ Binary operators in peach in descending order of priority:
 | `<=`     | less or equal           |
 | `&`      | logical and             |
 | `|`      | logical or              |
-| `!`      | is for logical negation |
 
 ### Expressions
 
