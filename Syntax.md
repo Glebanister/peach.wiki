@@ -1,52 +1,46 @@
+# Welcome to the peach wiki
+
+## Syntax
+
 ## Integers
 
 Integer can contain only digits. Integer range is from -2147483648 to 2147483647.
 
-## Unary operators
+### Unary operators
 
 Unary operator is placed before value. It takes this value and processes it.
 
 Unary operators in peach in descending order of priority:
 
-- `!` logical negation
+| Operator | Meaning          |
+|----------|------------------|
+| `!`      | logical negation |
 
-## Binary operators
+### Binary operators
 
 Binary operator is placed between two values. It takes corresponding values and processes them.
 
 Binary operators in peach in descending order of priority:
 
-- `**` binary power
+| Operator | Meaning                 |
+|----------|-------------------------|
+| `**`     | binary power            |
+| `*`      | multiplication          |
+| `/`      | integer division        |
+| `%`      | taking modulo           |
+| `+`      | summation               |
+| `-`      | subtraction             |
+| `==`     | equal                   |
+| `!=`     | not equal               |
+| `>`      | greater                 |
+| `>=`     | greater or equal        |
+| `<`      | less                    |
+| `<=`     | less or equal           |
+| `&`      | logical and             |
+| `|`      | logical or              |
+| `!`      | is for logical negation |
 
-- `*` multiplication
-
-- `/` integer division
-
-- `%` taking modulo
-
-- `+` summation
-
-- `-` subtraction
-
-- `==` equal
-
-- `!=` not equal
-
-- `>` greater
-
-- `>=` greater or equal
-
-- `<` less
-
-- `<=` less or equal
-
-- `&` logical and
-
-- `|` logical or
-
-- `!` is for logical negation
-
-## Expressions
+### Expressions
 
 Expressions may contain values, operatos, assignation operators, variables and round brackets.
 
@@ -58,9 +52,8 @@ For example:
 (12) ** (10)
 ```
 
-## Variables
+### Variables
 
-There is only one data in peach - `std::int32_t` at this moment.
 Variable name can start with latin or underscore and can contain latin letters, digits and underscores.
 
 You can't use undeclared variable. You can declare it with `let` keyword:
@@ -106,7 +99,7 @@ if a
     res = 2 ** 10
 ```
 
-## While loops
+### While loops
 
 Contains `condition` and `body`. `body` evaluates while `condition` not equals to 0.
 
