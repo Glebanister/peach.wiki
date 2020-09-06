@@ -1,7 +1,3 @@
-# Welcome to the peach wiki
-
-## Syntax
-
 ## Integers
 
 Integer can contain only digits. Integer range is from -2147483648 to 2147483647.
